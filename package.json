@@ -1,0 +1,12 @@
+{
+  "name": "weatherone",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "install:all": "npm --workspace backend i && npm --workspace frontend i",
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev"
+  }
+}
+

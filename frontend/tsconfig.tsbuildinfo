@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/ui/app.tsx","./src/ui/forecastchart.tsx","./src/ui/searchbar.tsx","./src/ui/weathercard.tsx","./src/utils/store.ts","./src/utils/ws.ts"],"version":"5.9.3"}
